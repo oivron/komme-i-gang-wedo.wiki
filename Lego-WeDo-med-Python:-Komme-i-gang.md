@@ -1,5 +1,3 @@
-# Lego WeDo med Python: Komme i gang
- 
 ## Innledning
 
 I denne veilederen forklarer vi hvordan du kommer i gang med å programmere Lego WeDo 2.0 med Python i Visual Studio Code for Windows. Visual Studio Code er en kildekode-editor, det vil si et program som brukes til å skrive tekstbasert programkode. Dette er en løsning som er godt egnet for elever som bruker skjermleser. For veldig mange elever med synsnedsettelse, er tekstbasert programmering det eneste som fungerer. Men løsningen passer også fint for andre elever som har nytte av å bruke tekstbasert programmering.
