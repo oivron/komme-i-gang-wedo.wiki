@@ -67,7 +67,7 @@ Det første du trenger er selve Python-systemet. Det er en verktøykasse som inn
     ```
 
 ## Tilkobling med Bluetooth
-![Bluetooth-innstillinger](https://github.com/oivron/komme-i-gang-microbit/blob/master/img/Visual%20Studio%20Code.png)
+![Bluetooth-innstillinger](https://github.com/oivron/komme-i-gang-wedo/blob/main/Bluetooth%20WeDo.png)
 
 Datamaskinen kommuniserer med WeDo 2.0 via Bluetooth. Men å bruke WeDo med Python fungerer ikke på samme måte som når du bruker WeDo-appen. Du er nødt til å bruke en USB Bluetooth-dongle eller adapter som kalles BLE112. Denne selges som tilbehør til WeDo 2.0-settet.
 
