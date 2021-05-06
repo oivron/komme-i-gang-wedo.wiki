@@ -23,7 +23,9 @@ Det første du trenger er selve Python-systemet. Det er en verktøykasse som inn
 
 ### Visual Studio Code
 
-1. [Beskrivelse av installasjonen av Visual Studio Code](https://github.com/oivron/coding-without-seeing/wiki/Visual-Studio-Code#installasjon-windows).
+#### Grunnleggende
+
+1. Installer først selve appen. [Installasjonen av Visual Studio Code er beskrevet her](https://github.com/oivron/coding-without-seeing/wiki/Visual-Studio-Code#installasjon-windows).
 
 ![Extension-feltet i Visual Studio Code](https://github.com/oivron/komme-i-gang-microbit/blob/master/img/VSCode%20Extension.png)
 
