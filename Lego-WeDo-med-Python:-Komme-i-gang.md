@@ -23,14 +23,14 @@ Det første du trenger er selve Python-systemet. Det er en verktøykasse som inn
 
 ### Visual Studio Code
 
-[Beskrivelse av installasjonen av Visual Studio Code](https://github.com/oivron/coding-without-seeing/wiki/Visual-Studio-Code#installasjon-windows).
+1. [Beskrivelse av installasjonen av Visual Studio Code](https://github.com/oivron/coding-without-seeing/wiki/Visual-Studio-Code#installasjon-windows).
 
 ![Extension-feltet i Visual Studio Code](https://github.com/oivron/komme-i-gang-microbit/blob/master/img/VSCode%20Extension.png)
 
 #### Legg til extensions
-10. Åpne nå Extensions (**Ctrl+Shift+X**). Dette gir deg et nytt felt til venstre i programvinduet.
-11. Søk etter «python» fra søkefeltet øverst i dette feltet. Installer utvidelsen **Python** fra **Microsoft** ved å velge den grønne Install-knappen.
-12. Start Visual Studio Code på nytt.
+2. Åpne nå Extensions (**Ctrl+Shift+X**). Dette gir deg et nytt felt til venstre i programvinduet.
+3. Søk etter «python» fra søkefeltet øverst i dette feltet. Installer utvidelsen **Python** fra **Microsoft** ved å velge den grønne Install-knappen.
+4. Start Visual Studio Code på nytt.
 
 ### Installer WeDo 2.0-modulen
 1.	For å kunne programmere WeDo med Python, trenger du en WeDo-modul som gir deg de Python-instruksjonene du trenger. Gå til terminal i Visual Studio Code (**Ctrl+Ø**). Først kan det være lurt å oppgradere verktøyet setuptools. Skriv følgende etterfulgt av Enter:
