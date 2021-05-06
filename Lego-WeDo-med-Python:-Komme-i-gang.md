@@ -23,29 +23,6 @@ Det første du trenger er selve Python-systemet. Det er en verktøykasse som inn
 
 ### Visual Studio Code
 
-![Startskjerm for Visual Studio Code](https://github.com/oivron/komme-i-gang-microbit/blob/master/img/Visual%20Studio%20Code.png)
-
-#### Installasjon
-1. Last ned Visual Studio Code fra [code.visualstudio.com](https://code.visualstudio.com).
-2. Kjør installasjonen.
-3. Velg **I accept the agreement** og behold standardvalgene gjennom hele veiviseren.
-4. Åpne programmet.
-
-![Knappen Open Folder i Visual Studio Code](https://github.com/oivron/komme-i-gang-microbit/blob/master/img/VSCode%20Open.png)
-
-#### Legg til mappe
-5. Åpne Explorer (**Ctrl+Shift+E**) og legg merke til at du får fram et nytt felt til venstre i programvinduet.
-6. I Explorer-feltet vil det stå: «You have not yet opened a folder».
-7. Velg knappen **Open Folder** eller bruk **Ctrl+K** etterfulgt av **Ctrl+O**.
-
-![Åpne-dialog i Visual Studio Code](https://github.com/oivron/komme-i-gang-microbit/blob/master/img/Open%20dialog.png)
-
-8. Du får fram en dialogboks. Opprett en ny mappe og gi den et beskrivende navn. Gå inn i den nye mappen og velg deretter knappen **Velg mappe**.
-
-![Explorer-feltet i Visual Studio Code](https://github.com/oivron/komme-i-gang-microbit/blob/master/img/VSCode%20Explorer.png)
-
-9. Mappen du valgte åpnes nå i Explorer-feltet i Visual Studio Code. Alle filer du oppretter blir lagret i denne mappen.
-
 ![Extension-feltet i Visual Studio Code](https://github.com/oivron/komme-i-gang-microbit/blob/master/img/VSCode%20Extension.png)
 
 #### Legg til extensions
